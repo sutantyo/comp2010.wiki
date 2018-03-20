@@ -51,8 +51,14 @@ Given two strings "abcab" and "abbca", can you find the longest common subsequen
 It seems trivial when you have a couple of short strings, but what about in these:
 ```
 CATAGTTTGGGCATGTTTCCCTTGTAGGTGTGAAACCACTTAGCTTCGCGCCGTAGTCCTAAAGGAAAACCTAT
+```
 and
+```
 CTACGTTGACACACCTACACTGCTCGAAGTAAATATACGAAGCGCGCGGCCTGGCCGGAGCCGTTCCGCATCGT
 ```
 
-How would you do this using brute force?
+How would you do this using brute force? You shouldn't, but how would you approach it?
+
+Can you see the overlapping subproblems? 
+
+Consider a string "a_1a_2a_3...a_m" and "b_1b_2b_3...b_n"
