@@ -18,10 +18,14 @@ f(7) = f(6) + f(5)
 which of course is a stupid way to do this! We notice that we are computing the same value again and again.
 Finding the n-th fibonacci number is a clear example that we have overlapping subproblem.
 
-> contrast this with divide and conquer, do you have overlapping subproblems with binary search?
+> contrast this with divide and conquer; do you have overlapping subproblems with binary search?
 > mergesort?
 
-So if you need to compute f(n), then you only need to compute f(1) once, f(2) once, and so on:
+Therefore it makes sense to compute these subproblems once, and then store the value somewhere.
+You can do this top-down (memoisation) or bottom-up (tabulating), but for 225 we're not really going 
+to care so much about this.
+
+So, let's do the bottom-up version: to compute f(n), you only need to compute f(1) once, f(2) once, and so on:
 ```
 int a = 1;
 int b = 1;
@@ -32,7 +36,12 @@ for(int i = 0; i < n-2; i++){
 } 
 return b;
 ```
-Challenge: can you write the above code without using variable `temp`?
+
+> Question: can you write the above code without using variable `temp`?
+
+> Question: can you modify the recursive approach to use dynamic programming?
+
+Reference: https://www.geeksforgeeks.org/?p=12635
 
 ### Longest Common Subsequence
 
