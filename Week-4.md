@@ -72,3 +72,35 @@ You have two possibilities here: either `a_1` matches `b_1`, or they don't:
 - if they do not match, then you have two more options: 
     - compare `"a_2 a_3 ... a_m"` to `"b_1 b_2 b_3 ... b_n"`, or
     - compare `"a_1 a_2 a_3 ... a_m"` to `"b_2 b_3 ... b_n"`
+
+Now, when comparing `"a_2 a_3 ... a_m"` to `"b_1 b_2 b_3 ... b_n"`, what if `a_2` do not match `b_1`? You have
+two more options. Do you see an overlapping subproblem? How do you avoid computing the subproblems again and again?
+
+If you come to class, then you would have seen me presenting this in a diagram that makes it very obvious, 
+and then showing how the diagram is basically a 2D array. I hope you remember this bit. 
+
+The actual algorithm is very easy, and I will demonstrate this in class. The important part is for you to appreciate the dynamic programming aspect of this problem.
+
+Reference: https://www.geeksforgeeks.org/longest-common-subsequence/
+
+### Longest Increasing Subsequence
+
+This is marked as a hard question in Week 3 notes (Q13), but I actually think it's not that bad. In fact, 
+if you take the special case where all integers are unique, you can use the LCSS algorithm above (can 
+you see how?)
+
+Given a sequence of integers, say, `[2, 4, 3, 5, 3, 7]`, what is the longest increasing subsequence?
+
+As in the previous questions, first question I like to ask is: how would you do this using brute force?
+How did you do it in your head?
+
+What about the LIS in 
+```
+[8, 10, 19, 12, 17, 15, 10, 6, 7, 9, 14, 6, 1, 6, 1, 4, 4, 6, 20, 10, 9, 4, 17, 9, 2, 11, 18, 12, 20, 11]
+```
+
+
+Reference: https://www.geeksforgeeks.org/longest-increasing-subsequence/
+
+Note that there is a O(n log n) method to do this as well!
+ 
