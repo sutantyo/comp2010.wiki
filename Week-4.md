@@ -45,3 +45,14 @@ Reference: https://www.geeksforgeeks.org/?p=12635
 
 ### Longest Common Subsequence
 
+The next problem is about finding the longest common subsequence (Q8-10 in Week 3, repeated as Q4-6 in Week 4).
+Given two strings "abcab" and "abbca", can you find the longest common subsequence?
+
+It seems trivial when you have a couple of short strings, but what about in these:
+```
+CATAGTTTGGGCATGTTTCCCTTGTAGGTGTGAAACCACTTAGCTTCGCGCCGTAGTCCTAAAGGAAAACCTAT
+and
+CTACGTTGACACACCTACACTGCTCGAAGTAAATATACGAAGCGCGCGGCCTGGCCGGAGCCGTTCCGCATCGT
+```
+
+How would you do this using brute force?
