@@ -6,4 +6,8 @@ number, i.e.
 ```
 1, 1, 2, 3, 5, 8, 13, 21, 34, 55
 ```
-It is not something you do recursively, because
+It is not something you do recursively, because you will be computing the same things and things again,
+e.g. if f(n) = the n-th fibonacci number
+```
+f(7) = f(6) + f(5) = f(5) + f(4) + f(4) + f(3) = f(4) + f(3) + f(3) + f(2) + f(3) + f(2) + ...
+```
