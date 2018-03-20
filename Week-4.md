@@ -7,7 +7,22 @@ number, i.e.
 1, 1, 2, 3, 5, 8, 13, 21, 34, 55
 ```
 It is not something you do recursively, because you will be computing the same things and things again,
-e.g. if f(n) = the n-th fibonacci number
+e.g. if f(n) = the n-th fibonacci number, n >= 1, then
 ```
-f(7) = f(6) + f(5) = f(5) + f(4) + f(4) + f(3) = f(4) + f(3) + f(3) + f(2) + f(3) + f(2) + ...
+f(7) = f(6) + f(5) 
+     = f(5) + f(4) + f(4) + f(3) 
+     = f(4) + f(3) + f(3) + f(2) + f(3) + f(2) + f(2) + f(1)
+```
+which of course is a stupid way to do this!
+
+In fact if you need to compute f(n), then you only need to compute f(1) once, f(2) once, and so on:
+```
+int a = 1;
+int b = 1;
+for(int i = 0; i < n-2; i++){
+  int temp = b;
+  b = a + b;
+  a = temp;
+} 
+return b;
 ```
