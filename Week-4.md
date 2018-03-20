@@ -61,4 +61,14 @@ How would you do this using brute force? You shouldn't, but how would you approa
 
 Can you see the overlapping subproblems? 
 
-Consider a string "a_1a_2a_3...a_m" and "b_1b_2b_3...b_n"
+Let's say you have two strings:
+```
+"a_1 a_2 a_3 ... a_m" and "b_1 b_2 b_3 ... b_n"
+```
+You have two possibilities here: either `a_1` matches `b_1`, or they don't: 
+
+- if `a_1` matches `b_1` then your longest common substring should contain `a_1` == `b_1`, you can then
+  compare `"a_2 a_3 ... a_m:` to `"b_2 b_3 ... b_n"`
+- if they do not match, then you have two more options: 
+    - compare `"a_2 a_3 ... a_m"` to `"b_1 b_2 b_3 ... b_n"`, or
+    - compare `"a_1 a_2 a_3 ... a_m"` to `"b_2 b_3 ... b_n"`
