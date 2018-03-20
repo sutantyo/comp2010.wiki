@@ -2,7 +2,7 @@
 
 ### Fibonacci
 
-The canonical example on why you do dynamic programming is computing the n-th fibonacci number.
+The canonical example for dynamic programming is computing the n-th fibonacci number.
 Recall that in a fibonacci sequence, the n-th number is the sum of the (n-1)-th and (n-2)-th 
 number, i.e.
 ```
@@ -15,9 +15,13 @@ f(7) = f(6) + f(5)
      = f(5) + f(4) + f(4) + f(3) 
      = f(4) + f(3) + f(3) + f(2) + f(3) + f(2) + f(2) + f(1)
 ```
-which of course is a stupid way to do this!
+which of course is a stupid way to do this! We notice that we are computing the same value again and again.
+Finding the n-th fibonacci number is a clear example that we have overlapping subproblem.
 
-In fact if you need to compute f(n), then you only need to compute f(1) once, f(2) once, and so on:
+> contrast this with divide and conquer, do you have overlapping subproblems with binary search?
+> mergesort?
+
+So if you need to compute f(n), then you only need to compute f(1) once, f(2) once, and so on:
 ```
 int a = 1;
 int b = 1;
@@ -29,4 +33,6 @@ for(int i = 0; i < n-2; i++){
 return b;
 ```
 Challenge: can you write the above code without using variable `temp`?
+
+### Longest Common Subsequence
 
