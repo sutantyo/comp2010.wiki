@@ -109,8 +109,10 @@ You can compute this naively, e.g.:
 - to compute L[4], you need to compute L[0]
 - to compute L[3], you need to compute L[2], L[1], L[0]
 
-See the overlapping subproblems again, just like in the fibonacci case? Can you use the same approach to make
-it more efficient? Yep, work from the left!
+See the overlapping subproblems just like in the fibonacci case? Can you use the same approach to make
+it more efficient? 
+
+Yep, work from the left.
 
 All you need is
 ```
@@ -125,8 +127,38 @@ for(int i = 1; i < L.length; i++){
 ```
 L[0] = 1, L[1] = 2, L[2] = 2, L[3] = 3, L[4] = 2, L[5] = 4
 ```
+The complexity of this algorithm is O(n^2). Can you see why?
 
 Reference: https://www.geeksforgeeks.org/longest-increasing-subsequence/
 
 Note that there is a O(n log n) method to do this as well!
+
+### Coin Row Problem
+
+Another hard problem, and this time I think it is actually hard. I don't have the time to write notes for this, because I don't plan to discuss it in class, but the reference in geeks for geeks is very good:
+
+https://www.geeksforgeeks.org/dynamic-programming-set-31-optimal-strategy-for-a-game/
+
+I don't expect the average 2nd year student to be able to solve this problem (or even understand the code), so don't worry too much if you don't understand it. However, I do expect you to be able to understand the problem 
+and see the overlapping subproblem. 
+
+<!---
+self note:
+
+10  5 20  9  1  8
+
+10 10 25 30 24      10
+    5 20 14 21 22    5
+      20 20 21 28   20
+          9  9 10    9
+             1  8    1
+                8    8
+
+how to get 30? well, this scenario is for 10 5 20 9, you can either take 10 or 9. If you take 10, then you look 
+at the scenario 5 20 9, if you take 9, you look at the scenario 10 5 20
+
+so max( 10 + min(20,20), 9 + min(10,20) ) 
+-->
+
+
  
