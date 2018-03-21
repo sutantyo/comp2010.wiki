@@ -140,7 +140,7 @@ Another hard problem, and this time I think it is actually hard. I don't have th
 https://www.geeksforgeeks.org/dynamic-programming-set-31-optimal-strategy-for-a-game/
 
 I don't expect the average 2nd year student to be able to solve this problem (or even understand the code), so don't worry too much if you don't understand it. However, I do expect you to be able to understand the problem 
-and see the overlapping subproblem. 
+and see the overlapping subproblems. 
 
 <!---
 self note:
