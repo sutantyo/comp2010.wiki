@@ -83,22 +83,48 @@ The actual algorithm is very easy, and I will demonstrate this in class. The imp
 
 Reference: https://www.geeksforgeeks.org/longest-common-subsequence/
 
-### Longest Increasing Subsequence
+### Longest (Strictly) Increasing Subsequence
 
 This is marked as a hard question in Week 3 notes (Q13), but I actually think it's not that bad. In fact, 
 if you take the special case where all integers are unique, you can use the LCSS algorithm above (can 
-you see how?)
+you see how?). To make this simpler, I will also limit it to strictly increasing subsequence.
 
-Given a sequence of integers, say, `[2, 4, 3, 5, 3, 7]`, what is the longest increasing subsequence?
+Given a sequence of integers, say, `[2, 4, 3, 5, 3, 7]`, what is the longest strictly increasing subsequence?
 
 As in the previous questions, first question I like to ask is: how would you do this using brute force?
 How did you do it in your head?
 
 What about the LIS in 
 ```
-[8, 10, 19, 12, 17, 15, 10, 6, 7, 9, 14, 6, 1, 6, 1, 4, 4, 6, 20, 10, 9, 4, 17, 9, 2, 11, 18, 12, 20, 11]
+[8,10,19,12,17,15,10,6,7,9,14,6,1,6,1,4,4,6,20,10,9,4,17,9,2,11,18,12,20,11]
 ```
 
+Ok, let's go back to `A = [2,4,3,5,3,7]`. What we need is a look-up table L, where
+```
+L[i] = the longest strictly increasing subsequence ending at A[i]
+```
+You can compute this naively, e.g.:
+
+- to compute L[5], you need to compute L[4], L[3], L[2], L[1], L[0],
+- to compute L[4], you need to compute L[0]
+- to compute L[3], you need to compute L[2], L[1], L[0]
+
+See the overlapping subproblems again, just like in the fibonacci case? Can you use the same approach to make
+it more efficient? Yep, work from the left!
+
+All you need is
+```
+for(int i = 1; i < L.length; i++){
+  for(int j = 0; j < i; j++){
+    if(arr[j] < arr[i] && L[i] < L[j]+1){
+      L[i] = L[j]+1;
+    }
+  }
+}
+```
+```
+L[0] = 1, L[1] = 2, L[2] = 2, L[3] = 3, L[4] = 2, L[5] = 4
+```
 
 Reference: https://www.geeksforgeeks.org/longest-increasing-subsequence/
 
