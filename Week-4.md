@@ -1,3 +1,73 @@
+## Divide and Conquer
+
+### Question 1
+
+```
+public static int fastExp(int p, int N) {
+// PRE: N >= 0  
+// POST: returns p^N
+  int x= p;
+  int y= 1;
+  int n= N;
+
+  while ( n > 0 ) {
+  // invariant: y*x^n == p^N
+    count++;
+    if (n%2 == 0) { 
+      x= x*x; 
+      n= n/2;
+    }
+    else { 
+      y= y*x; 
+      n= n-1;
+    }    
+  }
+  return y;
+}
+```
+How can you improve this code?
+
+What is the complexity of this code? What is the recurrence relation (what do I mean by this ...)?
+
+### Question 2
+
+Q2 is asking if squaring is faster than multiplying, and the answer is yes:
+```
+(a+b)*(c+d) = a*c + b*c + b*d + c*d (requires 4 multiplication)
+
+(a+b)*(a+b) = a*a + 2 * (a*b) + b*b (requires 3 multiplication)
+```
+By the way, why are we writing multiplication of as (a+b)*(c+d)? Isn't it just a * b? How do you think
+multiplication of big number is performed (think recursion).
+
+There is something called Karatsuba algorithm for multiplication: https://en.wikipedia.org/wiki/Karatsuba_algorithm
+
+Roughly:
+```
+(a * 10^m + b) * (c * 10^m + d) = (a*c) 10^2m + (a*d + b*c)^10^m + c*d
+```
+but
+```
+(a+b)*(c+d) = a*c + a*d + b*c + b*d
+so
+(a*d + b*c) = (a+b)*(c+d) - a*c - b*d
+```
+so really
+```
+(a * 10^m + b) * (c * 10^m + d) = (a*c) 10^2m + ((a+b)*(c+d) - a*c - b*d)^10^m + c*d
+```
+You are replacing '2 multiplication and 1 addition' with 1 multiplication and 4 addition.
+
+### Question 3
+
+The difference equation (or rather, recurrence relation) here is
+```
+T(n) = T(n/2) + O(n)
+```
+which is O(n log n) (similar to mergesort). I will illustrate this in class. Note that you can do this in 
+O(n), 
+
+
 ## Dynamic Programming
 
 ### Fibonacci
