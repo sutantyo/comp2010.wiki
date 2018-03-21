@@ -205,6 +205,8 @@ Note that there is a O(n log n) method to do this as well!
 
 ### Coin Row Problem
 
+This is Question 14 from the Week 3 Notes.
+
 Another hard problem, and this time I think it is actually hard. I don't have the time to write notes for this, because I don't plan to discuss it in class, but the reference in geeks for geeks is very good:
 
 https://www.geeksforgeeks.org/dynamic-programming-set-31-optimal-strategy-for-a-game/
