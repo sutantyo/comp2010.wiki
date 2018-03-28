@@ -1,3 +1,5 @@
+I don't have much to write this week because it is a lot easier to explain things on the whiteboard. Plus, you will get solutions next week anyway. At least this week you have time to try things out yourself.
+
 ## Question 1
 
 The company database has 10,000 customers sorted by name, 40% of them good customers, and these 
@@ -47,7 +49,7 @@ invariant: tA [a .. a+(i-a) + (j-mid)-1] is the sorted merge of
            A[a..i-1] and A[mid..j-1]
 ```
 
-## Question 5 and 6(Quicksort)
+## Question 5 and 6 (Quicksort)
 
-Remember the invariant for quicksort from the lecture notes. I'm going to discuss a 2nd way to do quicksort
+Remember the invariant for quicksort from the lecture notes. I'm going to discuss a 2nd way to do quicksort that is going to lead to Q6.
 
