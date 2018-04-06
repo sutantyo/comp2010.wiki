@@ -48,6 +48,13 @@ I'm going to assume that I don't have to remove the nodes from the BST! So all y
 
 How do you delete from a tree? How do you delete from a Binary Search Tree?
 
+If the node you are trying to delete is a leaf node, then that's easy. If it has only one child,
+that is still easy because you just replace that node with the child.
+If the node you are trying to delete has two children, well, now we 
+have to do something special.
+
+The full description is in the lecture notes. (Will add more later)
+
 ## Question 6
 
 The code I uploaded (see Question 1) is a solution to this approach, but it is inefficient. Why? How do we modify it so that it becomes more efficient?
