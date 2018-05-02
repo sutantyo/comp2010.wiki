@@ -28,7 +28,7 @@ catch(IOException e){
 
 The second option is to use the [Scanner class](https://docs.oracle.com/javase/9/docs/api/java/util/Scanner.html). BufferedReader is just a line reader, so it can only read line-by-line as a String. Scanner class is more versatile as it can read tokens. Here is the basic example, but I can show a bit more during the tutorial.
 
-```
+```java
 try(Scanner in = new Scanner(new File("src/books.txt")))
 {
   String[] elements;
