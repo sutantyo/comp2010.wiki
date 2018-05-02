@@ -65,7 +65,12 @@ I hope that makes enough sense, but really, it's not part of 225 (you will see t
 
 ## Comparator 
 
-I don't have time to write notes about this here, but I will explain in class. For reference, you can check https://www.geeksforgeeks.org/comparable-vs-comparator-in-java/
+I don't have time yet to complete the notes, so I will add more later.
 
+For a more complete reference, you can check https://www.geeksforgeeks.org/comparable-vs-comparator-in-java/
+
+When you create a new Java class, you do not generally have a way to compare different Objects of that class. For built-in types like int, double, etc, you can use the logical operator (<, >, ==), but for user-defined types (i.e. classes), you have to implement something yourself, e.g. compareTo, which you have written in Comp125. 
+
+Now, you're going to learn how to do this more properly!
 
 
