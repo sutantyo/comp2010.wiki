@@ -1,11 +1,24 @@
 The topic this week is on Priority Queue (Heaps). There is quite a lot of practical coding elements this week, so you should try coding them. The most important questions are Q1, Q3, Q5, Q9, and then maybe Q2. Let's see how much we can go through.
 
-I am not going to post code solutions on my GitHub because you should attempt these yourself.
+Generally, I am not going to post code solutions on my GitHub because you should attempt these yourself.
+However, Q9 is about reading text from a file, which you probably have not done before, and since this is going to be important for your second assignment, I'm going to put parts of the code here (as well as explaining it). The full code should be on my GitHub soon. 
 
-However, Q9 is about reading text from a file, which you probably have not done before, and since this is going to be important for your second assignment, I'm going to put the code here (as well as explaining it).
-
+## Reading a text file
 The first method is based on [BufferedReader class](https://docs.oracle.com/javase/8/docs/api/java/io/BufferedReader.html), and this is the method that Mark used in his example.
-
+```
+try(BufferedReader reader = Files.newBufferedReader(Paths.get("src/books.txt")))
+{
+  String line;
+  String[] elements;
+  while( (line=reader.readLine() ) != null){
+    elements = line.split(",");
+    booklist.add(new Book(elements[0], Double.parseDouble(elements[1])));
+  }
+}
+catch(IOException e){
+  System.out.println("exception: " + e);
+}
+```
 
 ## Exception
 
