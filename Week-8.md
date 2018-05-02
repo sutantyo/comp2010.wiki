@@ -63,7 +63,9 @@ So in the above example, Java can predict that something wrong will happen if th
 
 I hope that makes enough sense, but really, it's not part of 225 (you will see this more in 229). 
 
+## Comparator 
 
+I don't have time to write notes about this here, but I will explain in class. For reference, you can check https://www.geeksforgeeks.org/comparable-vs-comparator-in-java/
 
 
 
