@@ -44,11 +44,11 @@ catch(IOException e){
 }
 ```
 
-## Exception
+## Exceptions
 
-In the above code, some of you may have seen a `try-catch` block for the first time in your life. a `try-catch` block is used to handle **exceptions**, another term that you may not have heard before. It is not necessary for you to understand what exception is in 225. For 225, the reason you need to use `try` keyword is because the code won't compile otherwise, and that should be reason enough to use `try`. 
+In the above code, some of you may have seen a `try-catch` block for the first time in your life. A `try-catch` block is used to handle **exceptions**, another term that you may not have heard before. It is not necessary for you to understand what exceptions are in 225. For 225, the reason you need to use `try` keyword is because the code won't compile otherwise, and that should be reason enough to use `try`. 
 
-There are resources online if you are interested:
+However, it's not a difficult concept, and there are plenty of resources online if you are interested, e.g:
 
 https://beginnersbook.com/2013/04/java-exception-handling/
 https://beginnersbook.com/2013/04/try-catch-in-java/
