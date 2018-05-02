@@ -6,7 +6,7 @@ However, Q9 is about reading text from a file, which you probably have not done 
 ## Reading a text file
 
 The first method is based on [BufferedReader class](https://docs.oracle.com/javase/9/docs/api/java/io/BufferedReader.html), and this is the method that Mark used in his example.
-```
+```java
 // you need a try block here because the file may not exist (read below about exceptions)
 try(BufferedReader reader = Files.newBufferedReader(Paths.get("src/books.txt")))
 {
