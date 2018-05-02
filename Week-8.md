@@ -4,14 +4,38 @@ Generally, I am not going to post code solutions on my GitHub because you should
 However, Q9 is about reading text from a file, which you probably have not done before, and since this is going to be important for your second assignment, I'm going to put parts of the code here (as well as explaining it). The full code should be on my GitHub soon. 
 
 ## Reading a text file
-The first method is based on [BufferedReader class](https://docs.oracle.com/javase/8/docs/api/java/io/BufferedReader.html), and this is the method that Mark used in his example.
+
+The first method is based on [BufferedReader class](https://docs.oracle.com/javase/9/docs/api/java/io/BufferedReader.html), and this is the method that Mark used in his example.
 ```
+// you need a try block here because the file may not exist (read below about exceptions)
 try(BufferedReader reader = Files.newBufferedReader(Paths.get("src/books.txt")))
 {
   String line;
   String[] elements;
+  // read a whole line until there are none left
   while( (line=reader.readLine() ) != null){
+    // the next line splits the line on the , character 
     elements = line.split(",");
+    // create a new book based on the entries (read the Book class)
+    booklist.add(new Book(elements[0], Double.parseDouble(elements[1])));
+  }
+}
+// if the file is not found, what should we do?
+catch(IOException e){
+  System.out.println("exception: " + e);
+}
+```
+
+The second option is to use the [Scanner class](https://docs.oracle.com/javase/9/docs/api/java/util/Scanner.html). BufferedReader is just a line reader, so it can only read line-by-line as a String. Scanner class is more versatile as it can read tokens. Here is the basic example, but I can show a bit more during the tutorial.
+
+```
+try(Scanner in = new Scanner(new File("src/books.txt")))
+{
+  String[] elements;
+  // hasNext() check if there are still any tokens left
+  while(in.hasNext()){
+    // grab the nextLine and split on ,
+    elements = in.nextLine().split(",");
     booklist.add(new Book(elements[0], Double.parseDouble(elements[1])));
   }
 }
@@ -28,6 +52,16 @@ There are resources online if you are interested:
 
 https://beginnersbook.com/2013/04/java-exception-handling/
 https://beginnersbook.com/2013/04/try-catch-in-java/
+
+In short, exceptions are mistakes in the code that cannot be checked until runtime. The compiler will try to detect your code and let you know if the are mistakes, e.g. if you misspelled something or use the wrong type. Unfortunately the compiler cannot predict that a user will ask for array position 100 when there is only 10 elements in the array. However, it can predict that such error may occur. 
+
+If an error occurs during runtime, a Java program will throw an exception and stop rather than continuing to run the program (with unknown consequences). 
+You have seen several exceptions yourself (e.g. array out-of-bound exception and null pointer exception). 
+So in the above example, Java can predict that something wrong will happen if the file name supplied is not found, and it forces you to handle that error. It's just good programming practice.
+
+I hope that makes enough sense, but really, it's not part of 225 (you will see this more in 229). 
+
+
 
 
 
