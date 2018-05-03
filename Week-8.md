@@ -28,7 +28,7 @@ catch(IOException e){
 }
 ```
 
-The second option is to use the [Scanner class](https://docs.oracle.com/javase/9/docs/api/java/util/Scanner.html). BufferedReader is just a line reader, so it can only read line-by-line as a String. Scanner class is more versatile as it can read tokens. Here is the basic example, but I can show a bit more during the tutorial.
+The second option is to use the [Scanner class](https://docs.oracle.com/javase/9/docs/api/java/util/Scanner.html). BufferedReader is just a line reader, so it can only read line-by-line as a String. Scanner class is more versatile as it can read tokens. Here is the code that does the exact same thing as the BufferedReader example above.
 
 ```java
 try(Scanner in = new Scanner(new File("src/books.txt")))
@@ -44,6 +44,18 @@ try(Scanner in = new Scanner(new File("src/books.txt")))
 catch(IOException e){
   System.out.println("exception: " + e);
 }
+```
+
+The biggest difference between BufferedReader an Scanner is that Scanner is a parser, meaning that it can read in more than just lines, for example, if there is a line with 2 integers, a double and a string, e.g:
+```
+104 15 200.24 Hello
+```
+then you can set Scanner to put them into different variables, e.g.:
+```
+int a = in.nextInt();
+int b = in.nextInt();
+double c = in.nextDouble();
+String s = in.next();
 ```
 
 ## Exceptions
@@ -71,6 +83,17 @@ For a more complete reference, you can check https://www.geeksforgeeks.org/compa
 
 When you create a new Java class, you do not generally have a way to compare different Objects of that class. For built-in types like int, double, etc, you can use the logical operator (<, >, ==), but for user-defined types (i.e. classes), you have to implement something yourself, e.g. compareTo, which you have written in Comp125. 
 
-Now, you're going to learn how to do this more properly!
+You need to be able to compare user-defined types so that you can leverage many of Java's built-in classes that needs object comparison. The most important one for this week is the PriorityQueue class (how else can you know which one has the highest priority?). Another useful one to use is Collections.sort(). 
 
+The method that Mark suggest you use is to create a Comparator class. Here is an example:
 
+```
+import java.util.Comparator;
+
+public class BookSorter implements Comparator<Book>{	
+
+  public int compare(Book b1, Book b2){
+    return b1.getName().compareTo(b2.getName());
+  }
+}
+```
