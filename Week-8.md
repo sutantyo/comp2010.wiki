@@ -97,3 +97,21 @@ public class BookSorter implements Comparator<Book>{
   }
 }
 ```
+
+** Question 1
+
+int pqsize = pq.size();
+if (pqsize % 2 == 1){
+  for (int i = 0; i < pqsize/2; i++){
+    pq.poll();
+  }
+  System.out.println(pq.peek());
+}
+else{
+  for (int i = 0; i < pqsize/2-1; i++)
+    pq.poll();
+  float median = pq.poll();
+  median = (median + pq.poll())/2;
+  System.out.println(median);
+}
+```
