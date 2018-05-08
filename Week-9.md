@@ -77,3 +77,23 @@ Another thing you have to manage is when you have to subtract a number on the in
 
 ## Question 8 
 
+Start by completing `countWords(..)` and then move on `mergeSubsetCount(..)`. It might be useful for your assignment.
+
+The key methods you should use are, from `TreeMap` class:
+```
+put()
+get()
+containsKey()
+```
+
+I also suggest using a smaller dictionary to test your code.
+
+## Question 9
+
+More coding exercises using maps. 
+
+## Question 10
+
+Recall how heapsort works, and see why it is O(n log n). If you want to sort in descending order, this can be done naturally using maxHeap. If you want to sort in descending order, you can do this naturally using minHeap.
+
+What if you want to sort in descending order using maxHeap though?
