@@ -15,6 +15,12 @@ What you need to know:
 4. How to insert
 5. How to delete (put -1)
 
+Plan today:
+
+1. Spend a bit of time on linear and quadratic probing
+2. Try the coding part yourself (Q3,Q4 or Q6,Q7)
+3. Spend half of the tutorial on Q8 and Q9 (coding)
+
 ## Question 1
 
 * Insert 26, 10, 12, 102, 39, 40
@@ -68,4 +74,6 @@ while (j < N) {
 Now when you're trying to insert/find, use the quadProbe array to get +1, -1, +4, -4, and so on.
 
 Another thing you have to manage is when you have to subtract a number on the index, e.g. suppose N = 13 (i.e. mod 13), and you have to try -16. Of course you cannot have index 13-16 = -3, so how do you ensure this won't happen? How do you ensure the index is always positive?
+
+## Question 8 
 
