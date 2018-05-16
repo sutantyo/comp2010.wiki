@@ -36,7 +36,7 @@ I will give the answer again, but note that it's pointless to know the answer if
 
 ## Question 4
 
-You need to read the code, and this should take the majority of your time in this tutorial. My advice is to always start with the smaller classes, and make a note of what they do. So for this code bundle, start by looking at the classes Edge, Vertex, and VertexIDList. 
+You need to read the code, and this should take the majority of your time in this tutorial. My advice is to always start with the smaller classes, and make a note of what they do. So for this code bundle, start by looking at the classes `Edge`, `Vertex`, and `VertexIDList`. 
 
 You are also going to encounter a new type: `Map.Entry<Integer,Boolean>`. It has three main methods:
 
@@ -44,7 +44,55 @@ You are also going to encounter a new type: `Map.Entry<Integer,Boolean>`. It has
 * `getValue()`
 * `setValue(V value)`
 
-If you like we can go through an example of this, but if you have done your TreeMap exercises from last week, this should be obvious.
+If you like we can go through an example of this, but if you have done your TreeMap exercises from last week, you should be able to figure out what this class do.
+
+Once you get a feel of the three smaller classes, it's time to give the class `Graph` a read. Start with the class attributes:
+```
+private TreeMap<Integer, Vertex> m;
+// Graph implemented using a TreeMap: key is vertex id label,
+// value is the vertex object, which contains the adjacency list
+// for that vertex
+
+private Integer numEdges;
+private Iterator<Map.Entry<Integer, Vertex>> gIt;
+```
+
+Recall that the class `Vertex` has these main attributes:
+```
+public class Vertex{
+  ...
+  Integer id; // Vertex label
+  VertexIDList adjs; // List of neighbours
+  Boolean marked;  // Used to indicate previously visited
+  Integer num; 
+  ...
+}
+```
+and that `VertexIDList` just extends `TreeMap<Integer, Boolean>`.
+
+Do you need to use the exact same code structure for your assignment? Probably not, but the key idea here is to understand how Java can be used to represent a graph data structure.
+
+For the question itself, here is the main code you need to understand/modify:
+```
+public void depthFirstTraversalRec1(Integer v) {
+// PRE: v is the id of a vertex in the graph
+// POST: Prints out a depth-first traversal of a graph
+//         (for just the connected component containing v)
+		
+  // Recursive version of DFT
+  System.out.print(" " + v);
+  getVertex(v).setMarked(); // get vertex object with id v,
+                            // indicate visited by setting marked
+  VertexIDList adjList = getVertex(v).getAdjs();
+		            // get adjacency list representing neighbours
+  Iterator<Integer> vIt = adjList.iterator();
+  while (vIt.hasNext()) {   // iterate over neighbours
+    Integer nextVertex = vIt.next();
+    if (!getVertex(nextVertex).isMarked())  // if neighbour hasn't been visited
+      depthFirstTraversalRec1(nextVertex); // visit it
+  }
+}
+```
 
 ## Question 5
 
