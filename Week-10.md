@@ -58,7 +58,7 @@ private Iterator<Map.Entry<Integer, Vertex>> gIt;
 ```
 
 Recall that the class `Vertex` has these main attributes:
-```
+```java
 public class Vertex{
   ...
   Integer id; // Vertex label
@@ -73,7 +73,7 @@ and that `VertexIDList` just extends `TreeMap<Integer, Boolean>`.
 Do you need to use the exact same code structure for your assignment? Probably not, but the key idea here is to understand how Java can be used to represent a graph data structure.
 
 For the question itself, here is the main code you need to understand/modify:
-```
+```java
 public void depthFirstTraversalRec1(Integer v) {
 // PRE: v is the id of a vertex in the graph
 // POST: Prints out a depth-first traversal of a graph
