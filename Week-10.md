@@ -26,6 +26,7 @@ The answer should be
 ```
 7 5 3 2 1 4 6 
 ```
+(I did that quickly, let me know if I messed up)
 
 ## Question 3
 
@@ -33,6 +34,7 @@ I will give the answer again, but note that it's pointless to know the answer if
 ```
 1 2 3 7 5 4 8 6
 ```
+(I did that quickly, let me know if I messed up)
 
 ## Question 4
 
