@@ -24,14 +24,14 @@ My advice when it comes to BFS and DFS is this: do not underestimate it. Draw yo
 
 The answer should be 
 ```
-7 1 2 5 4 8 6 3 
+7 5 3 2 1 4 6 
 ```
 
 ## Question 3
 
 I will give the answer again, but note that it's pointless to know the answer if you don't know how to do the question. The answer should be 
 ```
-1 3 2 4 
+1 2 3 7 5 4 8 6
 ```
 
 ## Question 4
