@@ -46,7 +46,30 @@ You are also going to encounter a new type: `Map.Entry<Integer,Boolean>`. It has
 * `getValue()`
 * `setValue(V value)`
 
-If you like we can go through an example of this, but if you have done your TreeMap exercises from last week, you should be able to figure out what this class do.
+Here is an example:
+```java
+  TreeMap<String,Integer> tm = new TreeMap<>();		
+  tm.put("Sean", 7);
+  tm.put("Nano", 9);
+  tm.put("Mime", 10);
+  tm.put("Alpha",5);
+		
+  Iterator<Map.Entry<String, Integer>> it; 
+  it = tm.entrySet().iterator();
+  while (it.hasNext()) {
+    Map.Entry<String, Integer> pairs = it.next();
+    System.out.println(pairs);
+    System.out.print(" " + pairs.getKey());
+    System.out.print(" " + pairs.getValue());
+    System.out.println();
+  }
+```
+Alternatively, you can use for-each loop as follows:		
+```java
+for (String s : tm.keySet()){
+  System.out.println(s + " " + tm.get(s));
+}
+```
 
 Once you get a feel of the three smaller classes, it's time to give the class `Graph` a read. Start with the class attributes:
 ```
