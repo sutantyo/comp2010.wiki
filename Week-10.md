@@ -1,3 +1,4 @@
+<!--
 Apparently we are running a bit behind due to the in-class test, so some of the materials on this tutorial may not be covered yet by Wednesday. For my Wednesday class, focus on Q1, Q4, and Q6. 
 
 The topics:
@@ -150,3 +151,4 @@ Another modification of the DFS traversal code.
 ## The rest of the questions
 
 For the rest of the exercises, I recommend Q8 first, then Q10 to get a better understanding on how to manipulate Graph-related code in Java. Both are coding heavy exercises.
+-->
