@@ -1,5 +1,4 @@
-<!--
-Apparently we are running a bit behind due to the in-class test, so some of the materials on this tutorial may not be covered yet by Wednesday. For my Wednesday class, focus on Q1, Q4, and Q6. 
+<!--Apparently we are running a bit behind due to the in-class test, so some of the materials on this tutorial may not be covered yet by Wednesday. For my Wednesday class, focus on Q1, Q4, and Q6.--> 
 
 The topics:
 
