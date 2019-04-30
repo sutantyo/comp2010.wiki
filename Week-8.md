@@ -99,7 +99,7 @@ public class BookSorter implements Comparator<Book>{
 ```
 
 
-##  Question 1
+##  Question 2
 
 ```java
 int pqsize = pq.size();
