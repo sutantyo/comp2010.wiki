@@ -1,9 +1,9 @@
-The topic this week is on Priority Queue (Heaps). There is quite a lot of practical coding elements this week, so you should try coding them. The most important questions are Q1, Q3, Q5, Q9, and then maybe Q2. Let's see how many we can go through.
+The topic this week is on Priority Queue (Heaps). There is quite a lot of practical coding elements this week, and you should try coding them. The most important questions are Q2, Q4, Q6, Q9, and then maybe Q3. Let's see how many we can go through.
 
 Q4 is one you should attempt yourself and can submit for feedback. It is an important question, so please do give it a go (I'd rather not go through it in class). 
 
 Generally, I am not going to post code solutions on my GitHub because you should attempt these yourself.
-However, Q9 is about reading text from a file, which you probably have not done before, and since this is going to be important for your second assignment, I'm going to put parts of the code here (as well as explaining it). You can see the full code in my repository under Week 8. 
+However, Q10 is about reading text from a file, which you probably have not done before, and since this is going to be important for your second assignment, I'm going to put parts of the code here (as well as explaining it). You can see the full code in my repository under Week 8. 
 
 ## Reading a text file
 
