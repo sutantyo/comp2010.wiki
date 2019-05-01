@@ -1,4 +1,4 @@
-The topic this week is on Priority Queue (Heaps). There is quite a lot of practical coding elements this week, and you should try coding them. The most important questions are Q2, Q4, Q6, Q9, and then maybe Q3. Let's see how many we can go through.
+The topic this week is on Priority Queue (Heaps). There is quite a lot of practical coding elements this week, and you should try coding them. The most important questions are Q4, Q2, Q5, Q6, Q8, Q9 and then maybe Q10. Let's see how many we can go through.
 
 Q4 is one you should attempt yourself and can submit for feedback. It is an important question, so please do give it a go (I'd rather not go through it in class). 
 
