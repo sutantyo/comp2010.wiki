@@ -1,4 +1,4 @@
-I don't have much to write this week because it is a lot easier to explain things on the whiteboard. Plus, you will get solutions next week anyway. At least this week you have time to try things out yourself.
+
 
 ## Question 1
 
