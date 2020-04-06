@@ -1,6 +1,6 @@
 
 
-## Question 1
+## Question 2
 
 The company database has 10,000 customers sorted by name, 40% of them good customers, and these 
 good customers account for 60% accesses to the database. 
