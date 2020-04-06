@@ -1,10 +1,13 @@
 ### Game Plan:
 
-1. Quicksort 
+1. Zoom recording
+2. Review of Comp125 (passing variables and arrays)
+3. Quicksort 
     - (https://www.jigsawplanet.com/?rc=play&pid=08627f572746)
-2. 
+    - Problems and Subproblems
+4. Do rest of questions 
 
-## Question 2
+### Question 2
 
 The company database has 10,000 customers sorted by name, 40% of them good customers, and these 
 good customers account for 60% accesses to the database. 
@@ -34,14 +37,14 @@ log(10000) = 9.210
 0.6 * log(4000) + 0.4 * (log(4000) + log(6000)) = 11.774
 ```
  
-## Question 3 and Question 4
+### Question 3 and Question 4
 
 These questions are simple 'design an efficient algorithm' questions, where you should try to minimise
 the complexity. I think it should be straightforward and I will let you give it a try.
 
-For Q1(c), when you are thinking O(log n), you should consider binary-search-style divide and conquer.
+For Q3(c), when you are thinking O(log n), you should consider binary-search-style divide and conquer.
 
-## Question 5
+### Question 5
 A simple 'trace the algorithm' question, which should be straightforward:
 
 ```
@@ -52,7 +55,10 @@ invariant: tA [a .. a+(i-a) + (j-mid)-1] is the sorted merge of
            A[a..i-1] and A[mid..j-1]
 ```
 
-## Question 6 (Quicksort)
+### Question 6 (Quicksort)
 
 Remember the invariant for quicksort from the lecture notes. I'm going to discuss a 2nd way to do quicksort that is going to lead to Q6.
 
+### Question 7 
+
+This is an interesting discussion question. Yes, it is possible to design a stack that retrieves the minimum element in constant time, as long as you don't have to remove it from the stack when you retrieve it. Otherwise, I don't see how it is possible (and this is contrary to the definition of a stack anyway). 
