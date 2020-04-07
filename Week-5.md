@@ -2,10 +2,11 @@
 
 1. Zoom recording
 2. Review of Comp125 (passing variables and arrays)
-3. Quicksort 
+3. Submission Question
+4. Quicksort 
     - (https://www.jigsawplanet.com/?rc=play&pid=08627f572746)
     - Problems and Subproblems
-4. Do rest of questions 
+5. Do rest of questions 
 
 ### Question 2
 
