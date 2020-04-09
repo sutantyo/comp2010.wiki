@@ -56,6 +56,25 @@ invariant: tA [a .. a+(i-a) + (j-mid)-1] is the sorted merge of
            A[a..i-1] and A[mid..j-1]
 ```
 
+Here is my implementation of Q3(c):
+```
+  private static int search(int[] arr, int first, int last) {
+	
+    if (arr[last] > arr[0])
+      return arr[last];
+		
+    while(first + 1 < last) {
+      int mid = (first+last)/2;
+      if (arr[mid] > arr[last])
+	first = mid;
+      else 
+	last = mid;
+
+  }
+  return Math.max(arr[first], arr[last]);
+}
+```
+
 ### Question 6 (Quicksort)
 
 Remember the invariant for quicksort from the lecture notes. I'm going to discuss a 2nd way to do quicksort that is going to lead to Q6.
