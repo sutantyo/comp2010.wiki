@@ -58,7 +58,7 @@ invariant: tA [a .. a+(i-a) + (j-mid)-1] is the sorted merge of
 
 Here is my implementation of Q3(c):
 ```
-  private static int search(int[] arr, int first, int last) {
+private static int search(int[] arr, int first, int last) {
 	
     if (arr[last] > arr[0])
       return arr[last];
@@ -69,9 +69,8 @@ Here is my implementation of Q3(c):
 	first = mid;
       else 
 	last = mid;
-
-  }
-  return Math.max(arr[first], arr[last]);
+    }
+    return Math.max(arr[first], arr[last]);
 }
 ```
 
