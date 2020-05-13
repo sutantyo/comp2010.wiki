@@ -121,27 +121,7 @@ public void depthFirstTraversalRec1(Integer v) {
 
 ## Question 5
 
-You need to have done Q4 to do this part, because all you need to do is to perform a traversal. Focus on Q6 before attempting this one.
-
-Here's a solution:
-```java
-public Integer findDegreeMoreThanK(Integer v, Integer k) {
-  getVertex(v).setMarked(); // get vertex object with id v, mark it
-  VertexIDList adjList = getVertex(v).getAdjs(); // get neighbours
-  Iterator<Integer> vIt = adjList.iterator();
-
-  Integer number_so_far = 0;
-  while (vIt.hasNext()) {   // iterate over neighbours
-    Integer nextVertex = vIt.next();
-    if (!getVertex(nextVertex).isMarked())  // if neighbour hasn't been visited
-    number_so_far = number_so_far + findDegreeMoreThanK(nextVertex,k); // visit it
-  }
-  if (adjList.size() >= k)
-    return 1 + number_so_far; 
-  else 
-    return number_so_far;
-}
-```
+Nothing to see here
 
 ## Question 6
 
