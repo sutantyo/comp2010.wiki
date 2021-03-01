@@ -1,5 +1,7 @@
 ## Introduction
 
+I like to think that there are two major themes running through this unit: **complexity** and **correctness**. 
+
 * Complexity:
     - Big-O notation
 
