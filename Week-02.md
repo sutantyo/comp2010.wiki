@@ -36,13 +36,37 @@ remembering the count, or noting how the virus can propagate, you use these to a
 A loop invariant is just a formalised version of this notion, specifically used to show that a loop is correct. To be more formal,
 a loop invariant is a statement that is:
 * true at the initialisation of the loop
-* true at the end of one iteration of the loop if it is true at the start of the loop (i.e. maintained)
+* true at the end of one iteration of the loop if it is true at the start of the loop (i.e. the correctness is maintained)
 
-The third condition
+The third condition is that, if it's also true at the end, then the termination condition (i.e. what makes the loop stop) is going
+to tell you that the loop is correctly performing its task.
+
+Let's say you want to write a loop that counts the number of negative integers in an array. Suppose that you use the variable `count` 
+to record the number of negative integers you have encountered so far
+A statement that satisfies the above condition is:
+```
+count is the number of negative integers in A[0 .. i-1]
+```
+where `A` is the array that you are traversing. 
+
+Some other problems we can discuss:
+* find the maximum element in an array
+* insertion sort / selection sort
+* VLSI chip problem
+
+## Complexity
+
+We're going to discuss one problem: given a room with `n` people, determine if there are two people with the same birthday.
+
+Here is a list of complexity classes that you're going to see in this unit, and also a small example for each:
+* `O(log n)` - binary search
+* `O(n)` - linear search, bucket sort
+* `O(n^2)` - pairwise comparison
+* `O(n log n)` - merge sort, quicksort
+
+You should also know about `O(1)` and `O(2^n)` (exponential) and `O(n!)`.
 
 
+## Kadane Algorithm
 
-### Sample Problem 2
-
-5 7 12 8 5 8 9 11 13 18
- 2 5 -4 -3 
+If there is time, I will also like to go through a cool and simple algorithm called the Kadane algorithm. 
