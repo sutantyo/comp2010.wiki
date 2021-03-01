@@ -1,5 +1,8 @@
 ## Introduction
 
+* Complexity:
+    - Big-O notation
+
 ### Complexity and Correctness
 
 The 
