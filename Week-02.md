@@ -70,3 +70,68 @@ You should also know about `O(1)` and `O(2^n)` (exponential) and `O(n!)`.
 ## Kadane Algorithm
 
 If there is time, I will also like to go through a cool and simple algorithm called the Kadane algorithm. 
+
+```
+import java.util.*;
+
+public class Kadane {
+	
+	public static void main(String args[]) {
+		
+		Random rgen = new Random(2);
+		int N = 30_000;
+		
+		ArrayList<Integer> values = new ArrayList<Integer>();
+		
+		for(int i = 0; i < N; i++) {
+			values.add(rgen.nextInt(1_000_000));
+		}
+		
+		
+		ArrayList<Integer> differences = new ArrayList<Integer>();
+		differences.add(0);
+		for(int i = 1; i < N; i++) {
+			differences.add(values.get(i) - values.get(i-1));
+		}
+		
+		System.out.println(values);
+		System.out.println(differences);
+
+		long start = System.currentTimeMillis();
+		System.out.println(kadane(differences));
+		long end = System.currentTimeMillis();
+		System.out.println("Kadane: " + (end-start) + "ms");
+		
+		start = System.currentTimeMillis();
+		System.out.println(brute_force(values));
+		end = System.currentTimeMillis();
+		System.out.println("Brute: " + (end-start) + "ms");
+	}
+	
+	
+	public static int brute_force(ArrayList<Integer> values) {
+		
+		int max_diff = 0;
+		for(int i = 0; i < values.size(); i++) {
+			for(int j = i+1; j < values.size(); j++) {
+				if (values.get(j) - values.get(i) > max_diff) {
+					max_diff = values.get(j) - values.get(i);
+				}
+			}
+		}
+		return max_diff;
+	}
+	
+	public static int kadane(ArrayList<Integer> diff) {
+		int max_diff = 0;
+		int current = 0;
+		for(int i = 1; i < diff.size(); i++) {
+			current = Math.max(0, current+diff.get(i));
+			max_diff = Math.max(max_diff,current);
+		}
+		return max_diff;
+		
+	}
+
+}
+```
