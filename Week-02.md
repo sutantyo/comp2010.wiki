@@ -33,7 +33,12 @@ In the above examples, there is a certain 'truth' that you cling on to, because 
 can (mathematically) convince yourself that you have done what you set out to do. Whether that's maintaining a certain speed,
 remembering the count, or noting how the virus can propagate, you use these to argue that what you're doing is correct.
 
-A loop invariant is just a formalised version of this notion, specifically used to show that a loop is correct.
+A loop invariant is just a formalised version of this notion, specifically used to show that a loop is correct. To be more formal,
+a loop invariant is a statement that is:
+* true at the initialisation of the loop
+* true at the end of one iteration of the loop if it is true at the start of the loop (i.e. maintained)
+
+The third condition
 
 
 
