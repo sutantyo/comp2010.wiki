@@ -17,10 +17,11 @@ S is the set of ALL chips
 C is a subset of S, and all chips in C are the same as each other
 S\C means the set of S after you remove elements in C
    e.g. if S = {1,2,3,4,5}, C = {1,2}, then S\C = {3,4,5}
+|S| is the order of S, which basically means the number of elements in the set S
 ```
 
-Run the algorithm using the following input: {B, B, B, G, G, G, G}, where B denotes a bad chip, and G denotes a good chip. 
-
+Run the algorithm using the following input: {B, B, B, G, G, G, G}, where B denotes a bad chip, and G denotes a good chip.
+Remember that there's always `|S/2| + 1` good chips in the S
 
 
 
