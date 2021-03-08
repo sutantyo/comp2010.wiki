@@ -23,7 +23,17 @@ S\C means the set of S after you remove elements in C
 Run the algorithm using the following input: {B, B, B, G, G, G, G}, where B denotes a bad chip, and G denotes a good chip.
 Remember that there's always `|S/2| + 1` good chips in the S. 
 
-The participation question 
+I don't think it's easy to come up with an invariant for this loop, and if I didn't see it from the lecture, I don't know
+if I would've come up with the same one. My first thought would be, `C contains the good chip`, which is obviously wrong 
+(can you think of a scenario why?). The correct loop invariant is: more than half (or half plus one?) of the chips in `C union A[i .. n-1]` are good. 
+
+The participation question on finding the majority element is very similar, and of course it works only when
+there is a majority. The invariant given by Annabelle is something like, "the set `C union A[i..n-1]` has
+the same majority as `A[0..n-1]`, where C is the analogue of the C we used earlier (will explain in class). 
+The exact wording is
+
+"Let B consist of the collection of items in A[i.. n-1] together with count items of value m. Then the majority in B is the same as the majority in A[0..n-1] AND it occurs at least (count+n-i)/2 + 1 times in B." (Note on those doing this participation question and submitting it. If you come up with THAT exact loop invariant, 
+I am 99.9999% sure that you just copying it from here). 
 
 
 
