@@ -32,9 +32,7 @@ there is a majority. The invariant given by Annabelle is something like, "the se
 the same majority as `A[0..n-1]`, where C is the analogue of the C we used earlier (will explain in class). 
 The exact wording is
 
-"Let B consist of the collection of items in A[i.. n-1] together with count items of value m. Then the majority in B is the same as the majority in A[0..n-1] AND it occurs at least (count+n-i)/2 + 1 times in B." (Note on those doing this participation question and submitting it. If you come up with THAT exact loop invariant, 
-I am 99.9999% sure that you just copying it from here). 
-
+"Let B consist of the collection of items in A[i.. n-1] together with count items of value m. Then the majority in B is the same as the majority in A[0..n-1] AND it occurs at least (count+n-i)/2 + 1 times in B." (if you submit this, you'll definitely getting a 0 from me for participation).
 
 
 
