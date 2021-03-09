@@ -8,6 +8,7 @@ Hopefully you have a feel of what a loop invariant is by now. Here are the examp
 3. Counting the number of odd integers in the array
     - in class: `count` is the number of odd integers in `A[0..i-1]`
 4. Sorting an array using insertion sort or selection sort
+    - the new array is always sorted (not properly done this one)
 5. Finding x^n
 
 
