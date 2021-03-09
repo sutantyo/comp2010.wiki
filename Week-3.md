@@ -4,8 +4,12 @@ Hopefully you have a feel of what a loop invariant is by now. Here are the examp
 
 1. Walking 10 metres, using `step_1_metre()` function
 2. Searching for the largest element in the array
-3. Sorting an array using insertion sort or selection sort
-4. Finding x^n
+    - in class: 
+3. Counting the number of odd integers in the array
+    - in class: `count` is the number of odd integers in `A[0..i-1]`
+4. Sorting an array using insertion sort or selection sort
+5. Finding x^n
+
 
 ## VLSI chips design (good guys vs bad guys)
 
