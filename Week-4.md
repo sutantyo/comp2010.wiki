@@ -1,3 +1,16 @@
+## Submission question from Week 3
+
+For the loop invariant question, the goal of this question is to get you to use a loop invariant to 
+show that the code is doing what it is supposed to do. So if the question assesses whether or not
+you know how to use the loop invariant, then you **need** to restate the loop invariant.
+Don't just say, "according to the loop invariant, etc, etc" without stating the
+loop invariant explicitly, since we cannot work out whether you actually used the 
+loop invariant or just examine what the code is doing. 
+
+Plus, you can assume that the loop invariant is correct, because it is given to you (you were told that
+it IS the loop invariant). A few submissions says that the loop invariant is correct because the code 
+terminates or that it is doing the right thing. Obviously this is the other way around!
+
 ## Divide and Conquer
 
 ### Question 1
